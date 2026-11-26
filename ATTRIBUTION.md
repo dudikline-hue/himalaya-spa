@@ -31,16 +31,18 @@ Any ID resolves at `https://www.pexels.com/photo/<id>/`.
 
 ## Background video (sequoia-home, 11/26)
 
-Real footage, no AI, no zoom or pan added. Web cuts are 1920x1080 and 960x540 H.264 at 24 fps with no audio. Full table, sources and measurements: `~/himalaya-spa-media/video/INDEX.md`.
+Band and closing clips are real footage, no AI, no zoom or pan added; the home hero is AI-generated (Google Flow). Web cuts are 1920x1080 and 960x540 H.264 at 24 fps with no audio. Full table, sources and measurements: `~/himalaya-spa-media/video/INDEX.md`.
 
 | Slot | Files in `assets/` | Source | Author | License |
 |---|---|---|---|---|
-| Home hero | `hero-c-green-stream-27546116*.mp4`, `-poster.jpg` | https://www.pexels.com/video/a-small-stream-runs-through-a-lush-green-forest-27546116/ | Unal Karabiber | Pexels License (no attribution required) |
+| Home hero | `hero-sequoia-1920.mp4`, `hero-sequoia-960.mp4`, `hero-sequoia-poster.jpg` | Generated with Google Flow for Himalaya on the owner's account (approved by David 11/26) | Himalaya (AI-generated) | Not stock; no third-party license or credit |
 | Home band 1 | `band1-b-oil-pour-52147*.mp4`, `-poster.jpg` | https://mixkit.co/free-stock-video/a-skilled-masseuse-pours-down-an-essential-oil-into-a-52147/ | Mixkit | Mixkit Stock Video Free License |
 | Closing chapter, every page | `contact-a-water-stone-51665*.mp4`, `-poster.jpg` | https://mixkit.co/free-stock-video/a-continues-flow-of-water-over-a-smooth-stone-in-51665/ | Mixkit | Mixkit Stock Video Free License |
 | Inner-page backdrop (band 2) | `band2-d-spa-tealight-petals-7303017*.mp4`, `-poster.jpg` | https://www.pexels.com/video/burning-candle-and-rose-petals-7303017/ | Cup of Couple | Pexels License (no attribution required) |
 
 Round 2 (11/26): Hero A (mist only, no trees visible) replaced by Hero C; inner pages now use the band-2 spa tea-light clip (the earlier single-candle clips were rejected). The Grok rainforest clip below is no longer used by this branch.
+
+Round 4 (11/26): the Pexels stream hero (27546116) is replaced by the Google Flow sequoia clip above, generated for Himalaya, not stock.
 
 ## Hero video
 
