@@ -22,8 +22,11 @@
   --text: #FFFFFF;
   --text-soft: rgba(255,255,255,0.82);
   --text-muted: rgba(255,255,255,0.58);
-  --accent: #D8BE92;
-  --accent-deep: #B99B66;
+  --accent: #EDCF92;
+  --accent-deep: #D9B877;
+  --wm-gold: #EDCF92;
+  --wm-glow: rgba(232,201,138,0.45);
+  --wm-white: #FFFFFF;
   --font-display: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
   --radius: 16px;
@@ -63,8 +66,14 @@ header.site.is-over{position:fixed;left:0;right:0;background:transparent;border-
 header.site.is-over.is-solid{background:rgba(6,20,15,.9);border-bottom-color:var(--hairline);
   backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 header .shell{display:flex;align-items:center;gap:2rem;height:var(--header-h)}
-.brand{font:500 1.05rem/1 var(--font-display);letter-spacing:.3em;text-decoration:none;white-space:nowrap}
-.brand i{font-style:normal;color:var(--accent)}
+.brand{display:inline-flex;flex-direction:row;align-items:baseline;gap:.75em;font:600 1.05rem/1 var(--font-display);
+  text-decoration:none;white-space:nowrap;color:var(--wm-gold)}
+.brand__name,.brand__sub,.hero__mark{text-shadow:0 0 12px var(--wm-glow)}
+.brand__name{letter-spacing:.3em;color:var(--wm-gold)}
+.brand__name i,.hero__mark i{font-style:normal;color:var(--wm-white);text-shadow:0 0 12px rgba(255,255,255,.3)}
+.brand__sub{font-size:.68em;font-weight:600;letter-spacing:.3em;color:var(--wm-gold)}
+footer.site .brand{flex-direction:column;align-items:flex-start;gap:.55em}
+footer.site .brand__sub{font-size:.62em;letter-spacing:.48em}
 nav.site{display:flex;gap:1.7rem;margin-left:auto;align-items:center}
 nav.site a{text-decoration:none;font-size:.92rem;font-weight:400;color:rgba(255,255,255,.8);
   transition:color .25s ease}
@@ -111,6 +120,8 @@ section{padding:clamp(4rem,9vw,7.5rem) 0}
 .menu-item__name{font-size:1.05rem;font-weight:400}
 .menu-item__dots{flex:1;border-bottom:1px dotted rgba(255,255,255,.22);transform:translateY(-4px)}
 .menu-item__price{font-size:1.05rem;color:var(--accent);white-space:nowrap}
+/* Gold text glows softly so it reads on the dark green and over video (David 11/26). */
+.eyebrow,.menu-item__price,.tile__name span,main h3[style*="--accent"]{text-shadow:0 0 12px var(--wm-glow)}
 .menu-item__meta{display:block;font-size:.84rem;color:var(--text-muted);margin-top:.25rem;font-weight:300}
 
 /* ---- Video band: the model's signature. A clip fills the band edge to edge
@@ -149,7 +160,7 @@ footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.15rem}
 footer.site ul a{display:inline-block;padding:.3rem 0}
 footer.site a{text-decoration:none;color:rgba(255,255,255,.68);transition:color .25s ease}
 footer.site a:hover{color:#fff}
-footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;color:#fff}
+footer.site .brand{font-size:1.1rem;margin-bottom:1.2rem}
 .legal{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--hairline);
   color:rgba(255,255,255,.55);font-size:.8rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
 
@@ -188,7 +199,7 @@ footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;co
 
 <header class="site">
   <div class="shell">
-    <a class="brand" href="index.html" aria-label="Himalaya Med Spa, home">HI<i>MA</i>LA<i>YA</i></a>
+    <a class="brand" href="index.html" aria-label="Himalaya Med Spa, home"><span class="brand__name">HI<i>MA</i>LA<i>YA</i></span><span class="brand__sub">MED SPA</span></a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site" id="site-nav" aria-label="Main">
               <a class="" href="treatments.html">Treatments</a>
@@ -288,7 +299,7 @@ footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;co
   <div class="shell">
     <div class="cols">
       <div>
-        <a class="brand" href="index.html">HI<i>MA</i>LA<i>YA</i></a>
+        <a class="brand" href="index.html"><span class="brand__name">HI<i>MA</i>LA<i>YA</i></span><span class="brand__sub">MED SPA</span></a>
         <p class="muted" style="margin:0 0 1rem;max-width:22ch">Advanced skin care in North Hollywood</p>
         <a href="https://www.instagram.com/himalayamedspa/" rel="noopener" target="_blank">Instagram</a>      </div>
       <div>
