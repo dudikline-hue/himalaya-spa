@@ -4,10 +4,13 @@
 <meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practitioners · Himalaya</title>
-<meta name="description" content="Skin &amp; Body">
+<title>Practitioners · Himalaya Med Spa</title>
+<meta name="description" content="Advanced skin care in North Hollywood">
+<meta name="theme-color" content="#06140F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Himalaya Med Spa","telephone":"+18185405152","email":"Himalayamedspa@gmail.com","address":{"@type":"PostalAddress","streetAddress":"6634 Ampere Ave","addressLocality":"North Hollywood","addressRegion":"CA","postalCode":"91606","addressCountry":"US"},"sameAs":["https://www.instagram.com/maya_arviv_advanced_skincare/"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Facials","itemListElement":[{"@type":"Offer","price":"120.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"First Time Client"}},{"@type":"Offer","price":"130.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Signature Facial"}},{"@type":"Offer","price":"150.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Premium Facial"}},{"@type":"Offer","price":"160.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Premium Facial + LED Therapy"}},{"@type":"Offer","price":"220.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Microneedling Treatment"}},{"@type":"Offer","price":"120.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Teen Acne Treatment"}}]}}</script>
 <style>
 :root{
   --bg: #06140F;
@@ -25,36 +28,50 @@
   --font-body: Poppins, -apple-system, BlinkMacSystemFont, sans-serif;
   --radius: 16px;
   --shade: rgba(6,20,15,0.88);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --wrap:1200px;
+  --header-h:72px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 1rem)}
 body{margin:0;background:var(--bg);color:var(--text);
      font:300 16px/1.7 var(--font-body);-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img,video{max-width:100%;display:block}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--accent);color:#06140F;
+  padding:.7rem 1.2rem;border-radius:999px;text-decoration:none;font-weight:500}
+.skip:focus{top:1rem}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
-/* The video sits behind every page and each section shades it, which is what
-   gives the whole site one continuous backdrop instead of a hero and then a
-   flat page. */
+/* Inner pages keep the one continuous forest behind everything. The home
+   page uses separate video bands instead, like the model. */
 .backdrop{position:fixed;inset:0;z-index:-2;overflow:hidden;background:var(--bg)}
 .backdrop video,.backdrop img{width:100%;height:100%;object-fit:cover}
 .backdrop::after{content:"";position:absolute;inset:0;background:var(--shade)}
 
-.shell{max-width:1180px;margin:0 auto;padding:0 1.6rem}
+.shell{max-width:var(--wrap);margin:0 auto;padding:0 1.6rem}
 .band{background:var(--shade);backdrop-filter:blur(2px)}
 .band--solid{background:var(--bg-band)}
 
-header.site{position:sticky;top:0;z-index:50;background:rgba(6,20,15,.72);
-  backdrop-filter:blur(14px);border-bottom:1px solid var(--hairline)}
-header .shell{display:flex;align-items:center;gap:2rem;height:72px}
-.brand{font:500 1rem/1 var(--font-display);letter-spacing:.26em;text-decoration:none;white-space:nowrap}
+/* ---- Header: always sticky (the model's is not). Over the home hero it is
+   clear; the first scroll gives it the solid forest ground. ------------- */
+header.site{position:sticky;top:0;z-index:50;background:rgba(6,20,15,.86);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--hairline);
+  transition:background-color .4s ease,border-color .4s ease}
+header.site.is-over{position:fixed;left:0;right:0;background:transparent;border-bottom-color:transparent;
+  backdrop-filter:none;-webkit-backdrop-filter:none}
+header.site.is-over.is-solid{background:rgba(6,20,15,.9);border-bottom-color:var(--hairline);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+header .shell{display:flex;align-items:center;gap:2rem;height:var(--header-h)}
+.brand{font:500 1.05rem/1 var(--font-display);letter-spacing:.3em;text-decoration:none;white-space:nowrap}
 .brand i{font-style:normal;color:var(--accent)}
-nav.site{display:flex;gap:1.6rem;margin-left:auto;align-items:center}
-nav.site a{text-decoration:none;font-size:.88rem;color:var(--text-muted);letter-spacing:.02em}
-nav.site a:hover,nav.site a.on{color:var(--text)}
-.book-btn{padding:.6rem 1.4rem;border-radius:999px;background:var(--accent);color:#06140F !important;
-  font-weight:500;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
-.menu-toggle{display:none;background:none;border:0;color:var(--text);font-size:1.4rem;cursor:pointer;margin-left:auto}
+nav.site{display:flex;gap:1.7rem;margin-left:auto;align-items:center}
+nav.site a{text-decoration:none;font-size:.92rem;font-weight:400;color:rgba(255,255,255,.8);
+  transition:color .25s ease}
+nav.site a:hover,nav.site a.on{color:#fff}
+nav.site a.on{box-shadow:inset 0 -1px 0 var(--accent)}
+.menu-toggle{display:none;background:none;border:1px solid var(--hairline);color:var(--text);
+  min-width:44px;height:44px;padding:0 1rem;border-radius:999px;cursor:pointer;margin-left:auto;font:400 .85rem/1 var(--font-body)}
 
 h1,h2,h3{font-family:var(--font-display);font-weight:300;letter-spacing:-.02em;margin:0}
 h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05}
@@ -67,16 +84,28 @@ p{margin:0 0 1.1rem}
 section{padding:clamp(4rem,9vw,7.5rem) 0}
 .rule{height:1px;background:var(--hairline);border:0;margin:0}
 
-.btn{display:inline-block;padding:.95rem 2.2rem;border-radius:999px;background:var(--accent);
-  color:#06140F;text-decoration:none;font-weight:500;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--hairline)}
+/* Type scale from the model's rhythm: heavy short headings, big thin lines
+   under them. */
+.t-h1{font:600 clamp(2.2rem,4.1vw,3.6rem)/1.1 var(--font-display);letter-spacing:-.015em}
+.t-h2{font:600 clamp(1.85rem,3.1vw,2.8rem)/1.12 var(--font-display);letter-spacing:-.015em}
+.t-thin{font-weight:200;font-size:clamp(1.15rem,1.85vw,1.7rem);line-height:1.5;color:rgba(255,255,255,.9)}
+
+/* ---- Buttons: pills in sentence case. Champagne = book, outline = the rest. */
+.btn,.book-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;
+  padding:.8rem 1.9rem;border-radius:999px;background:var(--accent);color:#06140F !important;
+  border:1px solid var(--accent);text-decoration:none;font:500 1rem/1.2 var(--font-body);letter-spacing:.01em;
+  cursor:pointer;transition:background-color .3s ease,border-color .3s ease,color .3s ease,transform .16s var(--ease-out)}
+.btn:hover,.book-btn:hover{background:#E6D2AE;border-color:#E6D2AE}
+.btn:active,.book-btn:active{filter:brightness(.92)}
+.btn.ghost{background:rgba(6,20,15,.37);color:#fff !important;border-color:rgba(255,255,255,.85)}
+.btn.ghost:hover{background:#fff;color:#06140F !important;border-color:#fff}
+.book-btn{min-height:42px;padding:.55rem 1.4rem;font-size:.92rem}
 
 .grid{display:grid;gap:1.4rem}
 .grid--3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .grid--2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
 .card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--radius);padding:1.8rem}
 
-/* Treatment menu: name and dotted leader to the price, like a printed card. */
 .menu-item{display:flex;align-items:baseline;gap:.9rem;padding:1.15rem 0;border-bottom:1px solid var(--hairline)}
 .menu-item:last-child{border-bottom:0}
 .menu-item__name{font-size:1.05rem;font-weight:400}
@@ -84,52 +113,100 @@ section{padding:clamp(4rem,9vw,7.5rem) 0}
 .menu-item__price{font-size:1.05rem;color:var(--accent);white-space:nowrap}
 .menu-item__meta{display:block;font-size:.84rem;color:var(--text-muted);margin-top:.25rem;font-weight:300}
 
-footer.site{background:var(--bg-band);border-top:1px solid var(--hairline);padding:4rem 0 2.5rem;font-size:.9rem}
-footer.site .cols{display:grid;gap:2.5rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
-footer.site h4{font:400 .72rem/1 var(--font-display);letter-spacing:.24em;text-transform:uppercase;
-  color:var(--accent);margin:0 0 1rem}
-footer.site a{text-decoration:none;color:var(--text-muted)}
-footer.site a:hover{color:var(--text)}
-.legal{margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--hairline);
-  color:var(--text-muted);font-size:.8rem;display:flex;gap:1rem;flex-wrap:wrap}
+/* ---- Video band: the model's signature. A clip fills the band edge to edge
+   and an oval vignette melts its edges into the page ground, so the footage
+   floats in the dark rather than sitting in a box. --vc is how dark the
+   centre stays (the model leaves it clear; we keep enough to read on). -- */
+.vband{position:relative;isolation:isolate;overflow:hidden;min-height:500px;display:grid;place-items:center;
+  text-align:center;padding:5rem 0;background:var(--bg)}
+.vband .vmedia{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.vband::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 70% 72% at 50% 50%,rgba(6,20,15,var(--vc,.4)) 0%,var(--bg) 72%)}
+/* Words in a band surface as it reaches mid-screen and sink as it leaves
+   (the model's out-in fade); --fx is set by the script below. */
+.vband [data-fade]{opacity:var(--fx,1)}
 
-@media (max-width:820px){
+/* ---- Closing chapter on every page: enquiry over video, map, footer ---- */
+.chapter{--vc:.72}
+.chapter .shell{width:100%;max-width:820px}
+.enquiry{display:grid;grid-template-columns:1fr 1fr;gap:1rem;text-align:left;margin-top:2.2rem}
+.enquiry label{display:block;font-size:.85rem;color:rgba(255,255,255,.82);margin:0 0 .4rem .9rem}
+.enquiry .full{grid-column:1/-1}
+.enquiry input,.enquiry textarea{width:100%;font:300 1.05rem/1.4 var(--font-body);color:#fff;
+  background:rgba(6,20,15,.62);border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.85rem 1.2rem;
+  transition:border-color .25s ease}
+.enquiry textarea{border-radius:20px;min-height:130px;resize:vertical}
+.enquiry input:focus,.enquiry textarea:focus{outline:none;border-color:var(--accent)}
+.enquiry__foot{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.enquiry__foot p{margin:0;font-size:.92rem;color:rgba(255,255,255,.75)}
+.map{display:block;width:100%;height:420px;border:0;filter:grayscale(1) invert(.9) hue-rotate(180deg) contrast(.9) brightness(.85)}
+.map-wrap{background:var(--bg-band)}
+
+footer.site{background:#040E0A;border-top:1px solid var(--hairline);padding:4.5rem 0 2rem;font-size:.92rem}
+footer.site .cols{display:grid;gap:2.5rem;grid-template-columns:1.2fr 1fr 1.25fr 1.3fr 1fr}
+footer.site h2{font:500 1.05rem/1.2 var(--font-display);letter-spacing:0;margin:0 0 1.1rem;color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.15rem}
+footer.site ul a{display:inline-block;padding:.3rem 0}
+footer.site a{text-decoration:none;color:rgba(255,255,255,.68);transition:color .25s ease}
+footer.site a:hover{color:#fff}
+footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;color:#fff}
+.tbc{display:inline-block;white-space:nowrap;color:var(--accent);border:1px dashed rgba(216,190,146,.6);border-radius:6px;padding:.15rem .5rem;font-size:.85rem}
+.legal{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--hairline);
+  color:rgba(255,255,255,.55);font-size:.8rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+
+/* ---- Phones: book and call stay one tap away ----------------------- */
+.mbar{display:none}
+@media (max-width:1024px){ footer.site .cols{grid-template-columns:1fr 1fr} }
+@media (max-width:900px){
   .menu-toggle{display:block}
-  nav.site{position:fixed;inset:72px 0 auto;flex-direction:column;background:var(--bg-band);
-    padding:1.5rem;gap:1.2rem;border-bottom:1px solid var(--hairline);display:none}
+  nav.site{position:fixed;inset:var(--header-h) 0 0;flex-direction:column;align-items:flex-start;background:var(--bg);
+    padding:2rem 1.6rem;gap:1.4rem;display:none;overflow:auto}
   nav.site.open{display:flex}
-  nav.site a{font-size:1rem}
+  nav.site a{font-size:1.35rem;font-weight:300}
+  nav.site .book-btn{font-size:1rem;margin-top:.6rem}
+  header.site.menu-open{background:var(--bg) !important}
+  .mbar{display:grid;grid-template-columns:1fr 1.7fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:60;
+    padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(6,20,15,.94);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--hairline)}
+  .mbar .btn{min-height:48px;padding:.6rem 1rem}
+  .mbar{transition:transform .35s var(--ease-out)}
+  .is-home:not(.past-hero) .mbar{transform:translateY(110%)}
+  body{padding-bottom:76px}
+  .enquiry{grid-template-columns:1fr}
+  .map{height:320px}
+  .vband{min-height:440px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+@media (max-width:560px){ footer.site .cols{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}
+  .vband [data-fade]{opacity:1}}
 </style>
 </head>
-<body>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="backdrop">
-  <video autoplay muted loop playsinline preload="metadata"
-         poster="assets/img/hero.jpg">
-    <source src="assets/img/hero.mp4" type="video/mp4">
-  </video>
+<div class="backdrop" aria-hidden="true">
+  <video class="vmedia" autoplay muted loop playsinline preload="metadata" tabindex="-1"
+         src="assets/hero.mp4" data-sm-src="assets/hero-sm.mp4"
+         poster="assets/hero.jpg"></video>
 </div>
 
 <header class="site">
   <div class="shell">
-    <a class="brand" href="index.html">HI<i>MA</i>LA<i>YA</i></a>
-    <button class="menu-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
-    <nav class="site">
-              <a class="" href="index.html">Home</a>
+    <a class="brand" href="index.html" aria-label="Himalaya Med Spa, home">HI<i>MA</i>LA<i>YA</i></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site" id="site-nav" aria-label="Main">
               <a class="" href="treatments.html">Treatments</a>
               <a class="" href="shop.html">Shop</a>
               <a class="" href="plans.html">Memberships</a>
-              <a class="on" href="team.html">Practitioners</a>
+              <a class="on" href="team.html" aria-current="page">Practitioners</a>
               <a class="" href="visit.html">Your first visit</a>
               <a class="" href="contact.html">Contact</a>
-              <a class="" href="signin.html">My account</a>
-            <a class="book-btn" href="book.html">Book</a>
+            <a class="book-btn" href="book.html">Book a treatment</a>
     </nav>
   </div>
 </header>
 
+<main id="main">
 <section style="padding-top:9rem">
   <div class="shell">
     <p class="eyebrow">Practitioners</p>
@@ -144,59 +221,141 @@ footer.site a:hover{color:var(--text)}
           </div>
   </section>
 </div>
+</main>
+
+<section class="vband chapter" aria-labelledby="enquiry-h">
+  <video class="vmedia" src="assets/hero.mp4" data-sm-src="assets/hero-sm.mp4" poster="assets/hero.jpg" autoplay muted loop playsinline preload="metadata" tabindex="-1" aria-hidden="true"></video>  <div class="shell">
+    <h2 class="t-h2" id="enquiry-h">Get in touch</h2>
+    <p class="t-thin" style="margin:1rem auto 0;max-width:40ch;font-size:clamp(1.05rem,1.5vw,1.3rem)">Send a question and we will get back to you. To book, choose a time online.</p>
+    <!-- No enquiry endpoint in Salon OS yet: the form hands the message to the visitor's mail app. -->
+    <form onsubmit="return previewOnly()" class="enquiry" action="mailto:Himalayamedspa@gmail.com" method="post" enctype="text/plain">
+      <div><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required></div>
+      <div><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="full"><label for="q-msg">Message</label><textarea id="q-msg" name="message" required></textarea></div>
+      <div class="enquiry__foot">
+        <p>Or call <a href="tel:+18185405152" style="color:#fff">(818) 540-5152</a></p>
+        <button class="btn ghost" type="submit">Send message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<div class="map-wrap">
+  <iframe class="map" title="Map: 6634 Ampere Ave, North Hollywood, CA 91606" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=6634%20Ampere%20Ave%2C%20North%20Hollywood%2C%20CA%2091606&amp;z=15&amp;output=embed"></iframe>
+</div>
 
 <footer class="site">
   <div class="shell">
     <div class="cols">
       <div>
-        <h4>Visit</h4>
-                  <p class="muted" style="margin:0">
-            1420 Alder Street, Suite 200<br>
-            Your City            CA 00000          </p>
-              </div>
+        <a class="brand" href="index.html">HI<i>MA</i>LA<i>YA</i></a>
+        <p class="muted" style="margin:0 0 1rem;max-width:22ch">Advanced skin care in North Hollywood</p>
+        <a href="https://www.instagram.com/maya_arviv_advanced_skincare/" rel="noopener" target="_blank">Instagram</a>      </div>
       <div>
-        <h4>Hours</h4>
-                  <div class="muted" style="display:flex;gap:1rem;justify-content:space-between;max-width:15rem">
-            <span>Sunday</span><span>Closed</span>
-          </div>
-                  <div class="muted" style="display:flex;gap:1rem;justify-content:space-between;max-width:15rem">
-            <span>Mon – Wed</span><span>9am – 7pm</span>
-          </div>
-                  <div class="muted" style="display:flex;gap:1rem;justify-content:space-between;max-width:15rem">
-            <span>Thursday</span><span>9am – 8pm</span>
-          </div>
-                  <div class="muted" style="display:flex;gap:1rem;justify-content:space-between;max-width:15rem">
-            <span>Fri – Sat</span><span>9am – 7pm</span>
-          </div>
-              </div>
-      <div>
-        <h4>Contact</h4>
-                  <p style="margin:0 0 .4rem"><a href="tel:5550102200">(555) 010-2200</a></p>
-                          <p style="margin:0"><a href="mailto:hello@himalaya.example">hello@himalaya.example</a></p>
-              </div>
-      <div>
-        <h4>Book</h4>
-        <p class="muted" style="margin:0 0 1rem">Live availability, no phone tag.</p>
-        <a class="btn" style="padding:.7rem 1.6rem" href="book.html">Book now</a>
+        <h2>Navigation</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+                      <li><a href="treatments.html">Treatments</a></li>
+                      <li><a href="shop.html">Shop</a></li>
+                      <li><a href="plans.html">Memberships</a></li>
+                      <li><a href="team.html">Practitioners</a></li>
+                      <li><a href="visit.html">Your first visit</a></li>
+                      <li><a href="contact.html">Contact</a></li>
+                      <li><a href="signin.html">My account</a></li>
+                  </ul>
       </div>
+      <div>
+        <h2>Treatments</h2>
+        <ul>
+                      <li><a href="treatment-first-time-client.html">First Time Client</a></li>
+                      <li><a href="treatment-signature-facial.html">Signature Facial</a></li>
+                      <li><a href="treatment-premium-facial.html">Premium Facial</a></li>
+                      <li><a href="treatment-premium-facial-led-therapy.html">Premium Facial + LED Therapy</a></li>
+                      <li><a href="treatment-microneedling-treatment.html">Microneedling Treatment</a></li>
+                      <li><a href="treatment-teen-acne-treatment.html">Teen Acne Treatment</a></li>
+                  </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="https://maps.google.com/?q=6634%20Ampere%20Ave%2C%20North%20Hollywood%2C%20CA%2091606" rel="noopener" target="_blank">6634 Ampere Ave<br>North Hollywood, CA 91606</a></li>          <li><a href="tel:+18185405152">(818) 540-5152</a></li>          <li><a href="mailto:Himalayamedspa@gmail.com">Himalayamedspa@gmail.com</a></li>        </ul>
+      </div>
+      <div>
+        <h2>Opening hours</h2>
+                  <span class="tbc">[Hours to be confirmed]</span>
+              </div>
     </div>
     <div class="legal">
-      <span>&copy; 2026 Himalaya</span>
-      <span class="muted" style="margin-left:auto">Site and booking by Salon OS</span>
+      <span>&copy; 2026 Himalaya Med Spa</span>
+      <span>Site and booking by Salon OS</span>
     </div>
   </div>
 </footer>
 
+<div class="mbar">
+  <a class="btn ghost" href="tel:+18185405152">Call</a>  <a class="btn" href="book.html">Book a treatment</a>
+</div>
+
 <script>
-// The nav is a plain list until this runs, so it works without JavaScript.
 (function () {
-  var t = document.querySelector('.menu-toggle'), n = document.querySelector('nav.site');
-  if (!t || !n) { return; }
-  t.addEventListener('click', function () {
-    var open = n.classList.toggle('open');
-    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var small = matchMedia('(max-width: 900px)').matches;
+
+  // Menu: a plain list until this runs, so it works without JavaScript.
+  var t = document.querySelector('.menu-toggle'), n = document.querySelector('nav.site'), h = document.querySelector('header.site');
+  if (t && n) {
+    t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      h.classList.toggle('menu-open', open);
+      t.setAttribute('aria-expanded', open ? 'true' : 'false');
+      t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      t.textContent = open ? 'Close' : 'Menu';
+    });
+  }
+
+  // Videos: phone cut on small screens, a little slower than real time,
+  // paused while off screen, and never started under reduced motion.
+  var vids = [].slice.call(document.querySelectorAll('video.vmedia'));
+  vids.forEach(function (v) {
+    if (still) { v.removeAttribute('autoplay'); v.preload = 'none'; v.pause(); return; }
+    if (small && v.dataset.smSrc) { v.src = v.dataset.smSrc; }
+    var slow = function () { v.defaultPlaybackRate = 0.7; v.playbackRate = 0.7; };
+    slow(); v.addEventListener('loadedmetadata', slow); v.addEventListener('play', slow);
   });
+  if (!still && 'IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) { p.catch(function () {}); } }
+        else { e.target.pause(); }
+      });
+    }, { rootMargin: '200px 0px' });
+    vids.forEach(function (v) { io.observe(v); });
+  }
+
+  // Header turns solid after the first scroll; band words fade in and out
+  // with their band (opacity only, one rAF per frame).
+  var bands = [].slice.call(document.querySelectorAll('.vband[data-fx]'));
+  var ticking = false;
+  function paint() {
+    ticking = false;
+    if (h && h.classList.contains('is-over')) { h.classList.toggle('is-solid', window.scrollY > 40); }
+    // On the home page the bottom bar waits until the hero's own button has scrolled away.
+    var hero = document.querySelector('.hero');
+    document.body.classList.toggle('past-hero', !hero || window.scrollY > hero.offsetHeight * 0.6);
+    if (still) { return; }
+    var vh = window.innerHeight;
+    bands.forEach(function (b) {
+      var r = b.getBoundingClientRect();
+      var d = Math.abs((r.top + r.height / 2) / vh - 0.5) / 0.38;   // 0 when the band is mid-screen
+      b.style.setProperty('--fx', Math.max(0.3, Math.min(1, 1.2 - d)).toFixed(3));
+    });
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }, { passive: true });
+  window.addEventListener('resize', paint);
+  paint();
 })();
 </script>
-<div style="position:fixed;left:0;right:0;bottom:0;z-index:999;background:rgba(216,190,146,.95);color:#06140F;font:400 13px/1.5 -apple-system,sans-serif;padding:.6rem 1rem;text-align:center">Design preview — booking, the shop and accounts need the full install to work.</div><script>function previewOnly(){alert("This is a design preview. Booking and ordering work on the installed version.");return false;}</script></body>
+<script>function previewOnly(){alert("This is a design preview. Booking and ordering work on the installed version.");return false;}</script></body>
 </html>
