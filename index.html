@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Himalaya Med Spa","telephone":"+18185405152","email":"Himalayamedspa@gmail.com","address":{"@type":"PostalAddress","streetAddress":"6634 Ampere Ave","addressLocality":"North Hollywood","addressRegion":"CA","postalCode":"91606","addressCountry":"US"},"sameAs":["https://www.instagram.com/himalayamedspa/"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Facials","itemListElement":[{"@type":"Offer","price":"120.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"First Time Client"}},{"@type":"Offer","price":"130.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Signature Facial"}},{"@type":"Offer","price":"150.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Premium Facial"}},{"@type":"Offer","price":"160.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Premium Facial + LED Therapy"}},{"@type":"Offer","price":"220.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Microneedling Treatment"}},{"@type":"Offer","price":"120.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Teen Acne Treatment"}}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HealthAndBeautyBusiness","name":"Himalaya Med Spa","telephone":"+18185405152","email":"Himalayamedspa@gmail.com","address":{"@type":"PostalAddress","streetAddress":"6634 Ampere Ave","addressLocality":"North Hollywood","addressRegion":"CA","postalCode":"91606","addressCountry":"US"},"sameAs":["https://www.instagram.com/himalayamedspa/"],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Facials","itemListElement":[{"@type":"Offer","price":"120.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"First Time Client"}},{"@type":"Offer","price":"130.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Signature Facial"}},{"@type":"Offer","price":"150.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Premium Facial"}},{"@type":"Offer","price":"160.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Premium Facial + LED Therapy"}},{"@type":"Offer","price":"220.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Microneedling Treatment"}},{"@type":"Offer","price":"120.00","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Teen Acne Treatment"}}]}}</script>
 <style>
 /* ---- 1. Hero: the forest fills the first screen; words centred ----- */
 .hero{position:relative;isolation:isolate;overflow:hidden;min-height:100vh;min-height:100svh;
@@ -266,7 +266,6 @@ footer.site ul a{display:inline-block;padding:.3rem 0}
 footer.site a{text-decoration:none;color:rgba(255,255,255,.68);transition:color .25s ease}
 footer.site a:hover{color:#fff}
 footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;color:#fff}
-.tbc{display:inline-block;white-space:nowrap;color:var(--accent);border:1px dashed rgba(216,190,146,.6);border-radius:6px;padding:.15rem .5rem;font-size:.85rem}
 .legal{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--hairline);
   color:rgba(255,255,255,.55);font-size:.8rem;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
 
@@ -351,7 +350,8 @@ footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;co
                 <span class="tile__name"><b>Premium Facial + LED Therapy</b><span>$160.00</span></span>
       </a>
           <a class="tile" href="treatment-microneedling-treatment.html">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Microneedling: pen device on the cheek, gloved hands, 1200 x 1340</span></div>                <span class="tile__name"><b>Microneedling Treatment</b><span>$220.00</span></span>
+                  <img src="assets/tile-microneedling.webp" alt="A gloved hand holding a microneedling pen to the cheek during a treatment" width="900" height="1000" loading="lazy" decoding="async">
+                <span class="tile__name"><b>Microneedling Treatment</b><span>$220.00</span></span>
       </a>
       </div>
   <div class="treat__more"><a class="btn ghost" href="treatments.html">See all treatments</a></div>
@@ -374,7 +374,8 @@ footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;co
         <a class="btn" href="book.html">Book your first visit</a>
       </div>
       <div class="fv__img">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Calm treatment room, bed made, soft daylight, no candles, 1000 x 1250</span></div>              </div>
+                  <img src="assets/firstvisit-card.webp" alt="A quiet treatment room with the facial bed made in white linen" width="1000" height="1250" loading="lazy" decoding="async">
+              </div>
     </div>
   </div>
 </section>
@@ -382,56 +383,57 @@ footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;co
 <section class="strip" aria-label="Inside the studio">
   <div class="strip__track">
           <div class="strip__item">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Stones and a folded towel on wood, no candles, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-room.webp" alt="An empty treatment room with the facial bed made and a lamp glowing" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item">
                   <img src="assets/strip-cream.webp" alt="Fingertips smoothing cream onto a cheek" width="960" height="800" loading="lazy" decoding="async">
               </div>
           <div class="strip__item">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Hands applying a mask with a brush, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-mask-brush.webp" alt="A soft brush applying a cream mask during a facial" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Folded towels and products on a wooden shelf, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-shelf.webp" alt="Rolled white towels and plain glass bottles on a wooden shelf" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">LED panel glowing over the bed, no face, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-led.webp" alt="An LED therapy panel glowing red over the treatment bed" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Steam over a bowl with herbs, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-steam.webp" alt="Steam rising from a ceramic bowl with eucalyptus" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Serums on a tray, labels turned away, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-serum-tray.webp" alt="Serum bottles, a jade roller and cotton pads on a brass tray" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Entrance or reception of the North Hollywood studio, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-entrance.webp" alt="The studio entrance with a wooden door, a bench and a tall plant" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item" aria-hidden="true">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Stones and a folded towel on wood, no candles, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-room.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item" aria-hidden="true">
                   <img src="assets/strip-cream.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
               </div>
           <div class="strip__item" aria-hidden="true">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Hands applying a mask with a brush, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-mask-brush.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item" aria-hidden="true">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Folded towels and products on a wooden shelf, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-shelf.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item" aria-hidden="true">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">LED panel glowing over the bed, no face, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-led.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item" aria-hidden="true">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Steam over a bowl with herbs, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-steam.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item" aria-hidden="true">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Serums on a tray, labels turned away, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-serum-tray.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
+              </div>
           <div class="strip__item" aria-hidden="true">
-                  <div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Entrance or reception of the North Hollywood studio, 960 x 800</span></div>              </div>
+                  <img src="assets/strip-entrance.webp" alt="" width="960" height="800" loading="lazy" decoding="async">
+              </div>
       </div>
   <div class="strip__pause"><button class="btn ghost" type="button" aria-pressed="false">Pause photos</button></div>
 </section>
 
-<section class="maya" aria-labelledby="maya-h">
-  <div class="shell maya__grid">
-    <div class="maya__img"><div class="slot" role="img" aria-label="Photo to come"><span class="slot__tag">Photo needed</span><span class="slot__need">Real photo of Maya in the treatment room (from her Instagram set), 1200 x 900</span></div></div>
-    <div>
-      <h2 class="t-h2" id="maya-h">Meet Maya</h2>
-      <p class="t-thin">Your treatments at Himalaya Med Spa are given by Maya. Her focus is acne, signs of aging, pigmentation and post-acne marks. You see the same practitioner at every visit, and your notes carry over from one appointment to the next.</p>
-      <div class="maya__links">
-        <a class="btn" href="book.html">Book a treatment</a>
-                  <a href="https://www.instagram.com/himalayamedspa/" rel="noopener" target="_blank">Instagram</a>
-              </div>
-    </div>
-  </div>
-</section>
 
 <script>
 (function () {
@@ -505,11 +507,12 @@ footer.site .brand{font-size:1.1rem;display:inline-block;margin-bottom:1.2rem;co
         <ul>
           <li><a href="https://maps.google.com/?q=6634%20Ampere%20Ave%2C%20North%20Hollywood%2C%20CA%2091606" rel="noopener" target="_blank">6634 Ampere Ave<br>North Hollywood, CA 91606</a></li>          <li><a href="tel:+18185405152">(818) 540-5152</a></li>          <li><a href="mailto:Himalayamedspa@gmail.com">Himalayamedspa@gmail.com</a></li>        </ul>
       </div>
-      <div>
+            <div>
         <h2>Opening hours</h2>
-                  <span class="tbc">[Hours to be confirmed]</span>
+                  <p class="muted" style="margin:0 0 .6rem;line-height:1.5">Sunday to Friday<br>9:00 AM to 6:00 PM</p>
+                  <p class="muted" style="margin:0 0 .6rem;line-height:1.5">Saturday<br>Closed</p>
               </div>
-    </div>
+          </div>
     <div class="legal">
       <span>&copy; 2026 Himalaya Med Spa</span>
       <span>Site and booking by Salon OS</span>
